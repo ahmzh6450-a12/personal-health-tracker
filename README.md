@@ -12,7 +12,9 @@
    يطابق `com.example.personal_health_tracker`.
 3. فعّل Email/Password في Firebase Authentication وأنشئ قاعدة Firestore.
 4. انشر قواعد الأمان من [`firestore.rules`](./firestore.rules) في Firebase.
-   تحفظ سجلات الصحة في `users/{uid}/health_records` وتُقرأ للمستخدم نفسه فقط.
+   تحفظ سجلات الصحة في `users/{uid}/health_records`، والأهداف في
+   `users/{uid}/goals`، والتغذية في `users/{uid}/nutrition_records`؛ لا يقرأها
+   أو يكتبها إلا المستخدم صاحب `uid`.
 5. شغّل:
 
    ```powershell
@@ -29,7 +31,8 @@
   الرئيسية آخر سجل، وتعرض التقارير السجلات الأحدث أولًا.
 - تأكد من نشر قواعد Firestore قبل تشغيل الحفظ والقراءة؛ القواعد المحلية لا تُطبّق
   تلقائيًا على مشروع Firebase.
-- الأهداف والوجبات أمثلة ثابتة وليست خططًا شخصية.
+- الأهداف والوجبات تُحفظ لكل مستخدم في Firestore. يعرض التطبيق سعرات سجلات
+  اليوم اعتمادًا على وقت الخادم في كل سجل.
 - Firebase مضبوط حاليًا لـ Android فقط. أعد إعداد iOS والويب قبل تشغيلهما.
 - يتطلب تكامل Health Connect في Android API 26 كحد أدنى وبيانات نبض القلب
   وصلاحياتها؛ إعدادات Manifest الحالية مهيأة لقراءة نبض القلب. أضف رابط سياسة

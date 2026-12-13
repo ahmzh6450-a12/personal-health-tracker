@@ -58,8 +58,7 @@ void main() {
     await tester.tap(goalsCard);
     await tester.pumpAndSettle();
 
-    expect(
-        find.text('أهداف مقترحة قابلة للتعديل حسب احتياجك.'), findsOneWidget);
-    expect(find.text('10,000 خطوة يوميًا'), findsOneWidget);
+    expect(find.text('يرجى تسجيل الدخول لعرض أهدافك.'), findsOneWidget);
+    expect(find.text('10,000 خطوة يوميًا'), findsNothing);
   });
 }

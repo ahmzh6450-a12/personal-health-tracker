@@ -296,7 +296,7 @@ class HomeScreenContent extends StatelessWidget {
               ),
               DataDisplayCard(
                 title: 'الأهداف الصحية',
-                subtitle: 'أهداف يومية مقترحة',
+                subtitle: 'أهدافك الصحية المسجلة',
                 icon: Icons.flag,
                 color: Colors.blue,
                 onTap: () => Navigator.push(
@@ -306,7 +306,7 @@ class HomeScreenContent extends StatelessWidget {
               ),
               DataDisplayCard(
                 title: 'التغذية',
-                subtitle: 'أمثلة تقديرية للسعرات في الوجبات',
+                subtitle: 'سجلات الوجبات والسعرات',
                 icon: Icons.restaurant_menu,
                 color: Colors.deepOrange,
                 onTap: () => Navigator.push(
